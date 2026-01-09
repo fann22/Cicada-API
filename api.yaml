@@ -1,0 +1,293 @@
+project:
+  name: "Cicada Script API"
+  description: "Complete API documentation for Cicada script executor"
+  language: "Lua"
+  version: "1.0.0"
+  author: "mojowastaken"
+
+# Struct/Type definitions
+structs:
+  - name: "PlayerPosition"
+    description: "Represents the position of an object"
+    fields:
+      - name: "X"
+        type: "float32"
+        description: "Object's X coordinate"
+      - name: "Y"
+        type: "float32"
+        description: "Object's Y coordinate"
+
+  - name: "PlayerClothes"
+    description: "Represents the position of an object"
+    fields:
+      - name: "Hat"
+        type: "number"
+        description: "Player's hat item"
+      - name: "Chest"
+        type: "number"
+        description: "Player's chest item"
+      - name: "Pants"
+        type: "number"
+        description: "Player's pants item"
+      - name: "Feet"
+        type: "number"
+        description: "Player's feet/boot/shoes item"
+      - name: "Face"
+        type: "number"
+        description: "Player's facial item"
+      - name: "Hand"
+        type: "number"
+        description: "Player's hand item"
+      - name: "Back"
+        type: "number"
+        description: "Player's back/wings item"
+      - name: "Hair"
+        type: "number"
+        description: "Player's hair item"
+      - name: "Neck"
+        type: "number"
+        description: "Player's necklace/scarf item"
+      - name: "Ances"
+        type: "number"
+        description: "Player's ancestral item"
+      - name: "Unknown1"
+        type: "number"
+        description: "Unknown"
+      - name: "Unknown2"
+        type: "number"
+        description: "Unknown"
+
+  - name: "PlayerState"
+    description: "Represents the state of a player"
+    fields:
+      - name: "FlagWalking"
+        type: "0x1"
+        description: "Player is walking"
+      - name: "FlagUnknown1"
+        type: "0x2"
+        description: "Unknown"
+      - name: "FlagSpawnRelated"
+        type: "0x4"
+        description: "Something related to spawning"
+      - name: "FlagExtended"
+        type: "0x8"
+        description: "Unknown"
+      - name: "FlagFacingLeft"
+        type: "0x10"
+        description: "Player is facing left"
+      - name: "FlagStanding"
+        type: "0x20"
+        description: "Player is standing"
+      - name: "FlagFireDamage"
+        type: "0x40"
+        description: "Player gets damaged by fire related"
+      - name: "FlagJumping"
+        type: "0x80"
+        description: "Player is jumping"
+      - name: "FlagGotKilled"
+        type: "0x100"
+        description: "Player is killed"
+      - name: "FlagPunching"
+        type: "0x200"
+        description: "Player is punching"
+      - name: "FlagPlacing"
+        type: "0x400"
+        description: "Player is placing"
+      - name: "FlagTileChange"
+        type: "0x800"
+        description: "Tile change related"
+      - name: "FlagGetPunched"
+        type: "0x1000"
+        description: "Player got punched"
+      - name: "FlagRespawning"
+        type: "0x2000"
+        description: "Player is respawning"
+      - name: "FlagCollectingObject"
+        type: "0x4000"
+        description: "Player is collecting object"
+      - name: "FlagTrampoline"
+        type: "0x8000"
+        description: "Player is jumping on trampoline-type block"
+      - name: "FlagGotDamage"
+        type: "0x10000"
+        description: "Player got damage"
+      - name: "FlagSliding"
+        type: "0x20000"
+        description: "Player is sliding"
+      - name: "FlagGliding"
+        type: "0x40000"
+        description: "Player is gliding"
+      - name: "FlagUnkGravityRelated"
+        type: "0x80000"
+        description: "Gravity related"
+      - name: "FlagSwiming"
+        type: "0x100000"
+        description: "Player is swiming"
+      - name: "FlagHangingOnAWall"
+        type: "0x200000"
+        description: "Player is hanging on a wall"
+      - name: "FlagPowerUpPunchStart"
+        type: "0x400000"
+        description: "Unknown"
+      - name: "FlagPowerUpPunchEnd"
+        type: "0x800000"
+        description: "Unknown"
+      - name: "FlagUnknownTileChange"
+        type: "0x1000000"
+        description: "Unknown tile change"
+      - name: "FlagHayCartRelated"
+        type: "0x2000000"
+        description: "Hay cart related"
+      - name: "FlagDoubleJumping"
+        type: "0x4000000"
+        description: "Player is jumping 2 times"
+      - name: "FlagUnknown2"
+        type: "0x8000000"
+        description: "Unknown"
+      - name: "FlagAcidDamage"
+        type: "0x10000000"
+        description: "Something todo with acid"
+
+  - name: "Bot"
+    description: "Represents a Bot instance with all its properties"
+    fields:
+      - name: "InstanceId"
+        type: "string"
+        description: "Bot's unique instance id"
+      - name: "GrowID"
+        type: "string"
+        description: "Bot's GrowID"
+      - name: "Ping"
+        type: "number"
+        description: "Bot's ping"
+      - name: "Level"
+        type: "number"
+        description: "Bot's level"
+      - name: "Gems"
+        type: "number"
+        description: "Bot's gems"
+      - name: "NetID"
+        type: "number"
+        description: "Bot's NetID"
+      - name: "Position"
+        type: "PlayerPosition"
+        description: "Bot's position"
+      - name: "IsInWorld"
+        type: "boolean"
+        description: "Are bots in the world?"
+      - name: "Say(string)"
+        type: "function"
+        description: "Check #bot:Say()"
+      - name: "Join(string)"
+        type: "function"
+        description: "Check #bot:Join()"
+      - name: "Sleep(number)"
+        type: "function"
+        description: "Sleep in ms. basically just Sleep() function but this can be chained"
+# type Player struct {
+	# NetID           int32
+	# Name            string
+	# UID             uint32
+	# Position        PlayerPosition
+	# Country         string
+	# State           tankpacket.PacketFlag
+	# TransmutedItems *[]ItemTransmutation
+	# Clothes         *PlayerClothes
+	# SkinColor       uint32
+	# GuildData       *PlayerGuildData
+# }
+  - name: "Player"
+    description: "Represents a Player with all its properties"
+    fields:
+      - name: "Name"
+        type: "string"
+        description: "Player's GrowID"
+      - name: "NetID"
+        type: "number"
+        description: "Player's NetID"
+      - name: "UID"
+        type: "number"
+        description: "Player's UserID"
+      - name: "Position"
+        type: "PlayerPosition"
+        description: "Player's position"
+      - name: "Country"
+        type: "String"
+        description: "Player's country flag id (example 'en')"
+      - name: "State"
+        type: "PlayerState"
+        description: "The state of a player"
+      - name: "Clothes"
+        type: "PlayerClothes"
+        description: "Clothes weared by player"
+      - name: "SkinColor"
+        type: "nunber"
+        description: "Player skin color represented in number"
+
+# Function definitions
+functions:
+  - name: "GetBot"
+    description: "Retrieves bot information by Instance"
+    parameters:
+      - name: "Instance"
+        type: "number"
+        description: "Instance of the bot"
+    returns:
+      type: "Bot or nil"
+      description: "Bot struct containing all bot information or nil if bot doesn't exist"
+    example: |
+      local bot = GetBot(0)
+      print(bot.name)
+      print(bot.status)
+      bot:Say("Hello World")
+  - name: "GetBots"
+    description: "Retrieves all bots information"
+    returns:
+      type: "[]Bot"
+      description: "Array of Bot struct containing all bot information"
+    example: |
+      for _, bot in pairs(GetBots()) do
+        bot:Say("Hello World")
+      end
+  - name: "bot:Say"
+    description: "Make the bot says something"
+    parameters:
+      - name: "Text"
+        type: "string"
+        description: "Words that the bot will say"
+    returns:
+      type: "Bot"
+      description: "Return Bot struct. can be chained"
+    example: |
+      GetBot(0):Say("Hello"):Sleep(1000):Say("World")
+  - name: "bot:Join"
+    description: "Tell the bot to join a world"
+    parameters:
+      - name: "Text"
+        type: "string"
+        description: "World to be joined"
+    returns:
+      type: "Bot"
+      description: "Return Bot struct. can be chained\nNote that if 'exit' were passed, the bot will automatically send exit_to_menu packet."
+    example: |
+      GetBot(0):Join("start"):Sleep(2000):Join("exit")
+  - name: "Sleep"
+    description: "Sleep in ms.\nthis sleep is async, which not gonna make your ui freeze\nThis function has 2 way to use, chained or normal use"
+    parameters:
+      - name: "Delay"
+        type: "number"
+        description: "Sleep for x time in ms"
+    returns:
+      type: "nil or Bot"
+      description: "This function can return neither nil or Bot struct. depends on how you use it"
+    example: |
+      -- non chained
+      local bot = GetBot(0)
+      bot:Join("Start")
+      Sleep(5000)
+      bot:Say("Hello World")
+
+      -- chained
+      local bot = GetBot(0)
+      bot:Join("Start"):Sleep(5000):Say("Hello World")
+  
