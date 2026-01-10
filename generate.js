@@ -209,9 +209,8 @@ function generateHTML(data) {
 
         .item-desc {
             font-size: 15px;
-            color: #white;
+            color: #A3ACB6;
             margin-bottom: 20px;
-            background: #1F2122;
         }
 
         .subsection-title {
