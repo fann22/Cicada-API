@@ -183,7 +183,7 @@ structs:
         description: "Check #bot:Join()"
       - name: "Sleep(number)"
         type: "function"
-        description: "Sleep in ms. basically just Sleep() function but this can be chained"
+        description: "Check #Sleep()"
 # type Player struct {
 	# NetID           int32
 	# Name            string

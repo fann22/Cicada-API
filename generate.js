@@ -99,7 +99,7 @@ function generateHTML(data) {
 
         .header p {
             font-size: 16px;
-            color: #807e7e;
+            color: #A3ACB6;
             margin-bottom: 16px;
         }
 
@@ -114,7 +114,7 @@ function generateHTML(data) {
             padding: 6px 12px;
             border-radius: 6px;
             font-size: 13px;
-            color: #807e7e;
+            color: #A3ACB6;
             border: 1px solid #1F2122;
         }
 
@@ -159,7 +159,7 @@ function generateHTML(data) {
         }
 
         .nav-list a {
-            color: #ababab;
+            color: #A3ACB6;
             text-decoration: none;
             font-size: 14px;
             display: block;
@@ -209,7 +209,7 @@ function generateHTML(data) {
 
         .item-desc {
             font-size: 15px;
-            color: white;
+            color: #A3ACB6;
             margin-bottom: 20px;
             background: #1F2122;
         }
@@ -217,7 +217,7 @@ function generateHTML(data) {
         .subsection-title {
             font-size: 14px;
             font-weight: 600;
-            color: #white;
+            color: #E8EEF5;
             margin: 20px 0 12px 0;
             text-transform: uppercase;
             font-size: 12px;
@@ -247,7 +247,7 @@ function generateHTML(data) {
         td {
             padding: 12px;
             font-size: 13px;
-            border-bottom: 1px solid #111827;
+            border-bottom: 1px solid #1F2122;
             color: white;
         }
 
@@ -262,17 +262,17 @@ function generateHTML(data) {
             font-family: 'SF Mono', 'Consolas', 'Liberation Mono', 'Menlo', monospace;
             font-size: 12px;
             color: #E83E8C;
-            border: 1px solid #111827;
+            border: 1px solid #121212;
         }
 
         pre {
-            background: #111827;
+            background: #121212;
             padding: 16px;
             border-radius: 6px;
             overflow-x: auto;
             font-size: 13px;
             line-height: 1.5;
-            border: 1px solid #2a2d34;
+            border: 1px solid #121212;
             margin: 16px 0;
         }
 
@@ -284,8 +284,8 @@ function generateHTML(data) {
         }
 
         .return-info {
-            background: #111827;
-            border: 1px solid #111827;
+            background: #121212;
+            border: 1px solid #121212;
             padding: 16px;
             border-radius: 6px;
             margin: 16px 0;
