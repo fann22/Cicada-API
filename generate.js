@@ -72,21 +72,21 @@ function generateHTML(data) {
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
-            color: #24292e;
+            color: #2e2d2e;
             background: #f6f8fa;
         }
 
         .container {
             max-width: 1200px;
             margin: 0 auto;
-            background: white;
+            background: #121212;
             min-height: 100vh;
             box-shadow: 0 0 0 1px rgba(0,0,0,.05);
         }
 
         .header {
-            background: white;
-            border-bottom: 1px solid #e1e4e8;
+            background: #121212;
+            border-bottom: 1px solid #1F2122;
             padding: 40px 40px 30px 40px;
         }
 
@@ -94,12 +94,12 @@ function generateHTML(data) {
             font-size: 32px;
             margin-bottom: 8px;
             font-weight: 600;
-            color: #24292e;
+            color: white;
         }
 
         .header p {
             font-size: 16px;
-            color: #586069;
+            color: #807e7e;
             margin-bottom: 16px;
         }
 
@@ -110,19 +110,19 @@ function generateHTML(data) {
         }
 
         .meta-item {
-            background: #f6f8fa;
+            background: #1F2122;
             padding: 6px 12px;
             border-radius: 6px;
             font-size: 13px;
-            color: #586069;
-            border: 1px solid #e1e4e8;
+            color: #807e7e;
+            border: 1px solid #1F2122;
         }
 
         .sidebar {
             position: sticky;
             top: 0;
-            background: #f6f8fa;
-            border-right: 1px solid #e1e4e8;
+            background: #1F2122;
+            border-right: 1px solid #1F2122;
             padding: 24px;
             overflow-y: auto;
             max-height: 100vh;
@@ -144,7 +144,7 @@ function generateHTML(data) {
         .nav-title {
             font-size: 12px;
             font-weight: 600;
-            color: #24292e;
+            color: white;
             text-transform: uppercase;
             letter-spacing: 0.5px;
             margin-bottom: 8px;
@@ -159,7 +159,7 @@ function generateHTML(data) {
         }
 
         .nav-list a {
-            color: #586069;
+            color: #ababab;
             text-decoration: none;
             font-size: 14px;
             display: block;
@@ -170,7 +170,7 @@ function generateHTML(data) {
 
         .nav-list a:hover {
             color: #0366d6;
-            background: #e1e4e8;
+            background: white;
         }
 
         .section {
@@ -183,14 +183,14 @@ function generateHTML(data) {
             color: #24292e;
             margin-bottom: 24px;
             padding-bottom: 8px;
-            border-bottom: 1px solid #e1e4e8;
+            border-bottom: 1px solid #1F2122;
         }
 
         .struct-item, .function-item {
             margin-bottom: 40px;
             padding: 24px;
-            background: #f6f8fa;
-            border: 1px solid #e1e4e8;
+            background: #1F2122;
+            border: 1px solid #1F2122;
             border-radius: 6px;
         }
 
@@ -201,7 +201,7 @@ function generateHTML(data) {
 
         .item-name {
             font-size: 20px;
-            color: #24292e;
+            color: white;
             margin-bottom: 8px;
             font-weight: 600;
             font-family: 'SF Mono', 'Consolas', 'Liberation Mono', 'Menlo', monospace;
@@ -209,14 +209,15 @@ function generateHTML(data) {
 
         .item-desc {
             font-size: 15px;
-            color: #586069;
+            color: #white;
             margin-bottom: 20px;
+            background: #1F2122;
         }
 
         .subsection-title {
             font-size: 14px;
             font-weight: 600;
-            color: #24292e;
+            color: #white;
             margin: 20px 0 12px 0;
             text-transform: uppercase;
             font-size: 12px;
@@ -227,27 +228,27 @@ function generateHTML(data) {
             width: 100%;
             border-collapse: collapse;
             margin-bottom: 20px;
-            background: white;
-            border: 1px solid #e1e4e8;
+            background: #121212;
+            border: 1px solid #121212;
             border-radius: 6px;
             overflow: hidden;
         }
 
         th {
-            background: #fafbfc;
+            background: #1E1E1E;
             padding: 12px;
             text-align: left;
             font-weight: 600;
             font-size: 13px;
             color: #24292e;
-            border-bottom: 1px solid #e1e4e8;
+            border-bottom: 1px solid #2a2d34;
         }
 
         td {
             padding: 12px;
             font-size: 13px;
-            border-bottom: 1px solid #e1e4e8;
-            color: #24292e;
+            border-bottom: 1px solid #111827;
+            color: white;
         }
 
         tr:last-child td {
@@ -255,23 +256,23 @@ function generateHTML(data) {
         }
 
         code {
-            background: #f6f8fa;
+            background: #1F2122;
             padding: 3px 6px;
             border-radius: 3px;
             font-family: 'SF Mono', 'Consolas', 'Liberation Mono', 'Menlo', monospace;
             font-size: 12px;
             color: #e83e8c;
-            border: 1px solid #e1e4e8;
+            border: 1px solid #111827;
         }
 
         pre {
-            background: #f6f8fa;
+            background: #111827;
             padding: 16px;
             border-radius: 6px;
             overflow-x: auto;
             font-size: 13px;
             line-height: 1.5;
-            border: 1px solid #e1e4e8;
+            border: 1px solid #2a2d34;
             margin: 16px 0;
         }
 
@@ -279,12 +280,12 @@ function generateHTML(data) {
             background: none;
             padding: 0;
             border: none;
-            color: #24292e;
+            color: white;
         }
 
         .return-info {
-            background: white;
-            border: 1px solid #e1e4e8;
+            background: #111827;
+            border: 1px solid #111827;
             padding: 16px;
             border-radius: 6px;
             margin: 16px 0;
@@ -298,17 +299,17 @@ function generateHTML(data) {
         }
 
         .return-desc {
-            color: #586069;
+            color: white;
             font-size: 13px;
         }
 
         .footer {
             text-align: center;
             padding: 24px;
-            background: #fafbfc;
-            color: #586069;
+            background: #1F2122;
+            color: white;
             font-size: 12px;
-            border-top: 1px solid #e1e4e8;
+            border-top: 1px solid white;
         }
 
         @media (max-width: 968px) {
