@@ -99,7 +99,7 @@ function generateHTML(data) {
 
         .header p {
             font-size: 16px;
-            color: #807e7e;
+            color: #A3ACB6;
             margin-bottom: 16px;
         }
 
@@ -114,7 +114,7 @@ function generateHTML(data) {
             padding: 6px 12px;
             border-radius: 6px;
             font-size: 13px;
-            color: #807e7e;
+            color: #A3ACB6;
             border: 1px solid #1F2122;
         }
 
@@ -159,7 +159,7 @@ function generateHTML(data) {
         }
 
         .nav-list a {
-            color: #ababab;
+            color: #A3ACB6;
             text-decoration: none;
             font-size: 14px;
             display: block;
