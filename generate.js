@@ -99,7 +99,7 @@ function generateHTML(data) {
 
         .header p {
             font-size: 16px;
-            color: #A3ACB6;
+            color: #807e7e;
             margin-bottom: 16px;
         }
 
@@ -114,7 +114,7 @@ function generateHTML(data) {
             padding: 6px 12px;
             border-radius: 6px;
             font-size: 13px;
-            color: #A3ACB6;
+            color: #807e7e;
             border: 1px solid #1F2122;
         }
 
@@ -159,7 +159,7 @@ function generateHTML(data) {
         }
 
         .nav-list a {
-            color: #A3ACB6;
+            color: #ababab;
             text-decoration: none;
             font-size: 14px;
             display: block;
@@ -180,7 +180,7 @@ function generateHTML(data) {
         .section-header {
             font-size: 24px;
             font-weight: 600;
-            color: #24292e;
+            color: white;
             margin-bottom: 24px;
             padding-bottom: 8px;
             border-bottom: 1px solid #1F2122;
@@ -209,8 +209,9 @@ function generateHTML(data) {
 
         .item-desc {
             font-size: 15px;
-            color: #A3ACB6;
+            color: white;
             margin-bottom: 20px;
+            background: #1F2122;
         }
 
         .subsection-title {
@@ -239,7 +240,7 @@ function generateHTML(data) {
             text-align: left;
             font-weight: 600;
             font-size: 13px;
-            color: #24292e;
+            color: white;
             border-bottom: 1px solid #2a2d34;
         }
 
@@ -260,7 +261,7 @@ function generateHTML(data) {
             border-radius: 3px;
             font-family: 'SF Mono', 'Consolas', 'Liberation Mono', 'Menlo', monospace;
             font-size: 12px;
-            color: #e83e8c;
+            color: #E83E8C;
             border: 1px solid #111827;
         }
 
